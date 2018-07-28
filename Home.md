@@ -1,1 +1,4 @@
-Welcome to the CAPDE wiki!
+**CAPDE** é um software de código aberto, qual foi desenvolvido com o intuito de auxiliar no processo de gerenciamento dos servidores, de modo que, facilite o cadastro, capacitação e identificação de servidores devidamente aptos para colaborar em determinada região.
+Atualmente disponível para Windows, qual pode ser feito o download da versão mais recente em [Releases](https://github.com/wesleyabelini/CAPDE/releases). Para cada versão do CAPDE, estará disponível uma versão *.zip que possibilita executar o software sem a necessidade de estar instalado. Uma segunda versão disponibilizada é o *.exe qual é necessário a instalação. Para que ambas as versões funcionem de fato, é necessário que o sistema esteja de acordo com os requisitos de software, qual pode ser conferido em abaixo.
+
+## Requisitos de Software
