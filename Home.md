@@ -12,4 +12,4 @@ Atualmente disponível para Windows, qual pode ser feito o download da versão m
 > O CAPDE foi desenvolvido para realizar o backup localmente todas as vezes que for finalizado. Após o backup local for realizado, o sistema tenta realizar o upload para o Google Drive, no entanto, é necessário configurar a API para tal tarefa. Para mais informações sobre como realizar o backup no Google Drive, consulte o guia [Habilitando Google Drive Backup](https://github.com/wesleyabelini/CAPDE/wiki/Habilitando-Google-Drive-Backup).
 
 ## Licença
-O software é distribuído sob [MIT License] - qual pode ser conferida em [LICENSE](https://github.com/wesleyabelini/CAPDE/blob/master/LICENSE).
+O software é distribuído sob MIT License - qual pode ser conferida em [LICENSE](https://github.com/wesleyabelini/CAPDE/blob/master/LICENSE).
